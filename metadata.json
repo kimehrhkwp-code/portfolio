@@ -1,0 +1,6 @@
+{
+  "name": "TITARVL",
+  "description": "Monochrome editorial digital design practice portfolio foundation built as a standalone single-file HTML document.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
